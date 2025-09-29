@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "3laba_DZ_Fedorov-ISP-233": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
